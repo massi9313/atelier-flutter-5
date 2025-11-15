@@ -7,7 +7,15 @@ class PageProfil extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        appBar: AppBar(title: Text("page profil")),
+        appBar: AppBar(centerTitle: true,
+        backgroundColor: Colors.blueAccent,
+        title:  Text("page profil",
+        style: TextStyle(
+          color: Colors.white,
+          fontSize: 24,
+          fontWeight: FontWeight.bold,
+          letterSpacing: 1.5,
+        ),)),
         body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
