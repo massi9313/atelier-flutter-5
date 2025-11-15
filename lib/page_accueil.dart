@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_app_navigation/page_infos.dart';
-
-
+import 'package:flutter_app_navigation/page_profil.dart';
 class PageAccueil extends StatelessWidget {
   const PageAccueil({super.key});
+
+
 
   @override
   Widget build(BuildContext context) {
@@ -20,7 +21,12 @@ class PageAccueil extends StatelessWidget {
                 Navigator.push(context, MaterialPageRoute(builder: (context) => PageInfos()),
                 );
                 },
-                child: Text("Allez a la page Infos"),)
+                child: Text("Allez a la page Infos")),
+
+                ElevatedButton(onPressed: () {
+                  Navigator.push(context, MaterialPageRoute(builder: (context) => PageProfil(),));
+                },
+                child: Text("aller a la page profil"),)
               
             ],
           ),
