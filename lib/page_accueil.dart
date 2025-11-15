@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+
 class PageAccueil extends StatelessWidget {
   const PageAccueil({super.key});
 
@@ -12,7 +13,7 @@ class PageAccueil extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: const [
-              Text("bienvenue sur la page d'accueiel !")
+              Text("bienvenue sur la page d'accueil !")
             ],
           ),
         ),
