@@ -26,7 +26,9 @@ class PageAccueil extends StatelessWidget {
                 ElevatedButton(onPressed: () {
                   Navigator.push(context, MaterialPageRoute(builder: (context) => PageProfil(),));
                 },
-                child: Text("aller a la page profil"),)
+                child: Text("aller a la page profil"),),
+
+                Image.network("https://picsum.photos/200", width: 200,)
               
             ],
           ),

@@ -17,8 +17,9 @@ class PageProfil extends StatelessWidget {
               ElevatedButton(onPressed: () {
                 Navigator.pop(context);
               },
-              child: Text("page precedente"),)
-            ],
+              child: Text("page precedente")),
+
+              Image.network("https://picsum.photos/200", width: 200,)            ],
           ),
         ),
       ),
