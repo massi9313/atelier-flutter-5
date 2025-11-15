@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_app_navigation/page_infos.dart';
 
 
 class PageAccueil extends StatelessWidget {
@@ -12,8 +13,15 @@ class PageAccueil extends StatelessWidget {
         body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
-            children: const [
-              Text("bienvenue sur la page d'accueil !")
+            children: [
+              Text("bienvenue sur la page d'accueil !"),
+              SizedBox(height: 20),
+              ElevatedButton(onPressed: () {
+                Navigator.push(context, MaterialPageRoute(builder: (context) => PageInfos()),
+                );
+                },
+                child: Text("Allez a la page Infos"),)
+              
             ],
           ),
         ),
